@@ -1,0 +1,7 @@
+step,before,after,note
+SAC load + fix + clip,1911.0,4747,(pieces)
+SPA load + fix + clip,1079.0,4787,(pieces)
+reserves dissolved by site,9534.0,339,(one shape per reserve)
+REPD: Wind Onshore in study area,14657.0,849,
+drop records without coordinates,,848,
+drop points located in another country (country-field errors),848.0,843,"[13097, 17480, 18043, 19465, 19990]"
